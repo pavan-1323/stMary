@@ -1,0 +1,2461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="St. Mary's Public School, Sanjeevininagar - Excellence in Education. K-10 State Board school in Bengaluru North offering strong academics and future-ready programs since 1998.">
+    <meta name="keywords" content="St. Mary's Public School, Sanjeevininagar, Bengaluru school, State Board, K-10 education, Kodigehalli">
+    <meta name="author" content="St. Mary's Public School">
+    <meta name="theme-color" content="#667eea">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="St. Mary's Public School - Excellence in Education">
+    <meta property="og:description" content="Strong Academics • Future-Ready Programs • Holistic Development since 1998">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="gallery/campus/campus-1.jpg">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "St. Mary's Public School",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sanjeevininagar, Kodigehalli Main Road",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560097",
+        "addressCountry": "IN"
+      },
+      "telephone": "080-23635080",
+      "email": "smps.sjn@gmail.com",
+      "foundingDate": "1998"
+    }
+    </script>
+    
+    <title>St. Mary's Public School - Excellence in Education Since 1998</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==================== CSS VARIABLES ==================== */
+        :root {
+            /* Light Mode Colors */
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --bg-accent: #f1f3f5;
+            --text-primary: #1a1a1a;
+            --text-secondary: #4a5568;
+            --text-tertiary: #718096;
+            --accent-primary: #2563eb;
+            --accent-secondary: #3b82f6;
+            --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --accent-gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --card-bg: rgba(255, 255, 255, 0.7);
+            --card-border: rgba(255, 255, 255, 0.3);
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+            --overlay: rgba(0, 0, 0, 0.4);
+            
+            /* Spacing */
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+            
+            /* Typography */
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        
+        [data-theme="dark"] {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-accent: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-tertiary: #94a3b8;
+            --accent-primary: #3b82f6;
+            --accent-secondary: #60a5fa;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+            --overlay: rgba(0, 0, 0, 0.6);
+        }
+        
+        /* ==================== RESET & BASE ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        /* Smooth scroll with offset for fixed navbar */
+        section[id] {
+            scroll-margin-top: 90px;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+        
+        /* ==================== TYPOGRAPHY ==================== */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); }
+        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+        h4 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+        
+        /* ==================== GLASSMORPHISM COMPONENTS ==================== */
+        .glass {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .glass-strong {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* ==================== BUTTONS ==================== */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            /* Improved touch target for mobile */
+            min-height: 48px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 2px solid var(--accent-primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--accent-primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* ==================== NAVIGATION ==================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            font-family: var(--font-heading);
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-primary);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .theme-toggle {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 50px;
+            padding: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .theme-toggle:hover {
+            transform: scale(1.05);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+        
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        /* Animated grid background */
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes gridMove {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(50px, 50px);
+            }
+        }
+        
+        /* Gradient orbs */
+        .hero-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            animation: orbFloat 15s ease-in-out infinite;
+            z-index: 2;
+        }
+        
+        .orb-1 {
+            top: 20%;
+            left: 10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 70%);
+            animation-delay: 0s;
+        }
+        
+        .orb-2 {
+            bottom: 20%;
+            right: 10%;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            animation-delay: 5s;
+        }
+        
+        @keyframes orbFloat {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(30px, -30px) scale(1.1);
+            }
+            66% {
+                transform: translate(-30px, 30px) scale(0.9);
+            }
+        }
+        
+        /* Stats badges in hero */
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+            animation: fadeInUp 1s ease-out 1.2s both;
+        }
+        
+        .hero-stat {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .hero-stat:nth-child(1) { animation-delay: 0s; }
+        .hero-stat:nth-child(2) { animation-delay: 0.3s; }
+        .hero-stat:nth-child(3) { animation-delay: 0.6s; }
+        .hero-stat:nth-child(4) { animation-delay: 0.9s; }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+            }
+            50% {
+                transform: scale(1.02);
+                box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.2);
+            }
+        }
+        
+        .hero-stat:hover {
+            transform: translateY(-5px) scale(1.05);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .hero-stat-icon {
+            font-size: 1.5rem;
+            margin-right: 0.5rem;
+        }
+        
+        .hero-stat-text {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: white;
+            max-width: 1000px;
+            padding: 2rem;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        
+        .hero-title span {
+            display: inline-block;
+            opacity: 0;
+            animation: fadeInLetter 0.1s ease-out forwards;
+        }
+        
+        @keyframes fadeInLetter {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 2vw, 1.8rem);
+            margin-bottom: 0.5rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        
+        .hero-features {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+        
+        /* ==================== TRUST POINTS ==================== */
+        .trust-section {
+            padding: var(--spacing-lg) 2rem;
+            background: var(--bg-secondary);
+        }
+        
+        .trust-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .trust-card {
+            padding: 2rem;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .trust-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .trust-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+        
+        .trust-label {
+            font-size: 0.9rem;
+            color: var(--text-tertiary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .trust-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+        }
+        
+        /* ==================== SECTION STYLES ==================== */
+        .section {
+            padding: var(--spacing-xl) 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .section-subtitle {
+            color: var(--accent-primary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .section-title {
+            margin-bottom: 1rem;
+        }
+        
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        /* ==================== GRID LAYOUTS ==================== */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        /* ==================== CARDS ==================== */
+        .card {
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .card-description {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        /* ==================== PROGRAMS SECTION ==================== */
+        .program-card {
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .program-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent-gradient);
+        }
+        
+        .program-number {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 3rem;
+            font-weight: 800;
+            opacity: 0.1;
+        }
+        
+        .program-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent-primary);
+        }
+        
+        .program-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-tertiary);
+            margin-bottom: 1rem;
+        }
+        
+        .program-features {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .program-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-secondary);
+        }
+        
+        .program-features li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+        }
+        
+        /* ==================== GALLERY ==================== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            background-color: var(--bg-accent);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-photo-count {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        
+        /* Lightbox Modal */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .lightbox-modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .lightbox-image {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+        }
+        
+        .lightbox-caption {
+            color: white;
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .lightbox-counter {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+            z-index: 10001;
+        }
+        
+        .lightbox-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+        
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .lightbox-nav:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-50%) scale(1.1);
+        }
+        
+        .lightbox-nav.prev {
+            left: 2rem;
+        }
+        
+        .lightbox-nav.next {
+            right: 2rem;
+        }
+        
+        .lightbox-thumbnails {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            overflow-x: auto;
+            max-width: 90vw;
+            padding: 0.5rem;
+        }
+        
+        .lightbox-thumbnail {
+            width: 80px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 6px;
+            cursor: pointer;
+            opacity: 0.5;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .lightbox-thumbnail:hover,
+        .lightbox-thumbnail.active {
+            opacity: 1;
+            border-color: white;
+        }
+        
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonial-card {
+            padding: 2.5rem;
+            position: relative;
+        }
+        
+        .testimonial-quote {
+            font-size: 3rem;
+            position: absolute;
+            top: 1rem;
+            left: 1.5rem;
+            opacity: 0.2;
+            line-height: 1;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--accent-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+        
+        .testimonial-info h4 {
+            margin-bottom: 0.2rem;
+            font-size: 1rem;
+        }
+        
+        .testimonial-role {
+            font-size: 0.9rem;
+            color: var(--text-tertiary);
+        }
+        
+        /* ==================== CONTACT FORM ==================== */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        
+        .contact-info {
+            padding: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--accent-primary);
+            margin-top: 0.2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--card-border);
+            border-radius: 12px;
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            font-family: var(--font-primary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        /* Improved focus visibility for accessibility */
+        a:focus, button:focus {
+            outline: 2px solid var(--accent-primary);
+            outline-offset: 2px;
+        }
+        
+        /* Remove outline for mouse users, keep for keyboard */
+        a:focus:not(:focus-visible), 
+        button:focus:not(:focus-visible) {
+            outline: none;
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        /* ==================== FOOTER ==================== */
+        footer {
+            background: var(--bg-secondary);
+            padding: var(--spacing-lg) 2rem 2rem;
+            margin-top: var(--spacing-xl);
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-primary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--card-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--accent-primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--card-border);
+            color: var(--text-tertiary);
+        }
+        
+        /* ==================== STATS SECTION ==================== */
+        .stats-section {
+            background: var(--accent-gradient);
+            color: white;
+            padding: var(--spacing-lg) 2rem;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .stat-item {
+            padding: 1rem;
+        }
+        
+        .stat-number {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        
+        /* ==================== TABLET RESPONSIVE (481px - 768px) ==================== */
+        @media (min-width: 481px) and (max-width: 768px) {
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                max-width: 500px;
+                margin: 2rem auto 0;
+            }
+            
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        /* ==================== MOBILE RESPONSIVE ==================== */
+        @media (max-width: 768px) {
+            html {
+                font-size: 14px;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background: var(--card-bg);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                padding: 5rem 2rem;
+                transition: right 0.3s ease;
+                box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                z-index: 1001;
+            }
+            
+            .hero {
+                min-height: 100vh;
+            }
+            
+            .hero-orb {
+                display: none;
+            }
+            
+            .hero-stats {
+                gap: 0.8rem;
+                margin-top: 2rem;
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                max-width: 100%;
+            }
+            
+            .hero-stat {
+                padding: 0.7rem 1rem;
+                font-size: 0.8rem;
+                white-space: nowrap;
+            }
+            
+            .hero-stat-icon {
+                font-size: 1.1rem;
+                margin-right: 0.3rem;
+            }
+            
+            .hero-stat-text {
+                font-size: 0.8rem;
+            }
+            
+            /* Lightbox mobile optimizations */
+            .lightbox-close {
+                top: 0.5rem;
+                right: 0.5rem;
+                width: 45px;
+                height: 45px;
+                font-size: 1.8rem;
+            }
+            
+            .lightbox-nav {
+                width: 45px;
+                height: 45px;
+                font-size: 1.8rem;
+            }
+            
+            .lightbox-nav.prev {
+                left: 0.5rem;
+            }
+            
+            .lightbox-nav.next {
+                right: 0.5rem;
+            }
+            
+            .lightbox-thumbnails {
+                max-width: 100%;
+                padding: 0.3rem;
+            }
+            
+            .lightbox-thumbnail {
+                width: 60px;
+                height: 45px;
+            }
+            
+            .gallery-photo-count {
+                font-size: 0.8rem;
+                padding: 0.4rem 0.8rem;
+            }
+            
+            .hero-content {
+                padding: 1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 100%;
+                padding: 0.9rem 1.5rem;
+                font-size: 0.95rem;
+            }
+            
+            .slide-nav {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .slide-nav.prev {
+                left: 1rem;
+            }
+            
+            .slide-nav.next {
+                right: 1rem;
+            }
+            
+            .slide-indicators {
+                bottom: 5rem;
+            }
+            
+            .scroll-indicator {
+                bottom: 1rem;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .section {
+                padding: 3rem 1rem;
+            }
+            
+            .section-header {
+                margin-bottom: 2rem;
+            }
+            
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            
+            .trust-card {
+                padding: 1.5rem 1rem;
+            }
+            
+            .trust-icon {
+                font-size: 2.5rem;
+            }
+            
+            .trust-value {
+                font-size: 1.2rem;
+            }
+            
+            .grid-2, .grid-3, .grid-4 {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .card {
+                padding: 1.5rem;
+            }
+            
+            .card-icon {
+                font-size: 2.5rem;
+            }
+            
+            .program-card {
+                padding: 1.5rem;
+            }
+            
+            .program-number {
+                font-size: 2rem;
+                top: 0.5rem;
+                right: 0.5rem;
+            }
+            
+            .program-title {
+                font-size: 1.1rem;
+            }
+            
+            .program-features li {
+                font-size: 0.9rem;
+                padding: 0.4rem 0;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .map-container {
+                height: 300px;
+            }
+            
+            .testimonial-card {
+                padding: 1.5rem;
+            }
+            
+            .testimonial-quote {
+                font-size: 2rem;
+                top: 0.5rem;
+                left: 1rem;
+            }
+            
+            .nav-container {
+                padding: 0 1rem;
+            }
+            
+            .logo {
+                font-size: 1.2rem;
+            }
+            
+            .logo-icon {
+                width: 35px;
+                height: 35px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            html {
+                font-size: 13px;
+            }
+            
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section {
+                padding: 2rem 1rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.75rem;
+            }
+            
+            h3 {
+                font-size: 1.3rem;
+            }
+        }
+        
+        /* ==================== ANIMATIONS ==================== */
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            animation: slideInLeft 0.6s ease-out forwards;
+        }
+        
+        @keyframes slideInLeft {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            animation: slideInRight 0.6s ease-out forwards;
+        }
+        
+        @keyframes slideInRight {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        /* ==================== UTILITY CLASSES ==================== */
+        .text-center { text-align: center; }
+        .text-gradient {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .mb-1 { margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 2rem; }
+        .mt-2 { margin-top: 2rem; }
+        
+        /* ==================== MAP ==================== */
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-top: 2rem;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">SM</div>
+                <span>St. Mary's</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#campus">Campus</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span id="menuIcon">☰</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <!-- Animated Grid Background -->
+        <div class="hero-background"></div>
+        
+        <!-- Gradient Orbs -->
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">Since 1998</div>
+            <h1 class="hero-title" id="heroTitle">St. Mary's Public School</h1>
+            <p class="hero-subtitle">Sanjeevininagar, Bengaluru</p>
+            <p class="hero-features">Excellence in Education • Preparation for Life</p>
+            <p class="hero-features">Strong Academics • Future-Ready Programs • Holistic Development</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Inquire Now</a>
+                <a href="#programs" class="btn btn-secondary">Explore Programs</a>
+            </div>
+            
+            <!-- Quick Stats Badges -->
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-icon">🏫</span>
+                    <span class="hero-stat-text">Established 1998</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-icon">📚</span>
+                    <span class="hero-stat-text">State Board K-10</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-icon">🚀</span>
+                    <span class="hero-stat-text">9 Future Programs</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-icon">🌟</span>
+                    <span class="hero-stat-text">Holistic Growth</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span style="font-size: 2rem; color: white;">↓</span>
+        </div>
+    </section>
+
+    <!-- ==================== TRUST POINTS ==================== -->
+    <section class="trust-section">
+        <div class="trust-grid">
+            <div class="trust-card glass">
+                <div class="trust-icon">🏫</div>
+                <div class="trust-label">Established</div>
+                <div class="trust-value">1998</div>
+            </div>
+            <div class="trust-card glass">
+                <div class="trust-icon">📖</div>
+                <div class="trust-label">Board</div>
+                <div class="trust-value">State Board</div>
+            </div>
+            <div class="trust-card glass">
+                <div class="trust-icon">🎓</div>
+                <div class="trust-label">Levels</div>
+                <div class="trust-value">K–10</div>
+            </div>
+            <div class="trust-card glass">
+                <div class="trust-icon">📍</div>
+                <div class="trust-label">Location</div>
+                <div class="trust-value">Bengaluru North</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section" id="about">
+        <div class="section-header">
+            <p class="section-subtitle">About Us</p>
+            <h2 class="section-title">Building Tomorrow's Leaders</h2>
+        </div>
+        
+        <div class="grid-2">
+            <div>
+                <h3 class="mb-2">Our Story</h3>
+                <p>St. Mary's Public School, established in 1998 in Sanjeevininagar, Bengaluru North, is dedicated to providing strong academics combined with future-ready skill development for K–10 students.</p>
+                <p>We focus on nurturing disciplined learners, confident individuals, and responsible citizens who thrive in both academics and real life.</p>
+                
+                <div class="mt-2">
+                    <h4>Vision</h4>
+                    <p>To nurture confident, compassionate, and capable individuals—empowering every child to break barriers, discover their potential, and create a brighter future for themselves and their world.</p>
+                </div>
+            </div>
+            
+            <div class="glass-strong" style="padding: 2.5rem;">
+                <h3 class="mb-2">Our Mission</h3>
+                <p>Our mission is to provide holistic, high-quality education that goes beyond academics—developing every child's mind, heart, and character.</p>
+                <p>We aim to bridge opportunity gaps by offering strong foundational learning, life skills, mentorship, and access to modern tools and technologies.</p>
+                <p>Through an inclusive and supportive environment, we strive to empower every learner to become a lifelong learner, responsible citizen, and leader of positive change.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRINCIPAL'S MESSAGE ==================== -->
+    <section class="section" style="background: var(--bg-secondary); margin: 0; padding: var(--spacing-xl) 2rem;">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <div class="glass-strong" style="padding: 3rem;">
+                <div style="font-size: 4rem; margin-bottom: 1.5rem; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.1));">💬</div>
+                <h3 class="mb-2">Principal's Message</h3>
+                <p style="font-size: 1.1rem; line-height: 1.8; font-style: italic;">
+                    "At St. Mary's Public School, every child stands at the centre of all we do. We nurture confident, compassionate, and capable learners—empowering them to discover their potential and shape a brighter future.
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.8; font-style: italic;">
+                    Rooted in holistic education, we go beyond academics to build minds, hearts, and character. Through inclusion, mentorship, and modern learning, we inspire every student to grow with purpose, lead with empathy, and learn for life.
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.8; font-style: italic;">
+                    Welcome to a community where learning ignites change—and every learner thrives."
+                </p>
+                <div class="mt-2">
+                    <strong>Nagarajappa K</strong><br>
+                    <span style="color: var(--text-tertiary);">Principal, St. Mary's Public School</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS SECTION ==================== -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">27+</span>
+                <p class="stat-label">Years of Excellence</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">K-10</span>
+                <p class="stat-label">Comprehensive Education</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">9</span>
+                <p class="stat-label">Future-Ready Programs</p>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <p class="stat-label">Student Success Focus</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ACADEMICS ==================== -->
+    <section class="section" id="academics">
+        <div class="section-header">
+            <p class="section-subtitle">Academics</p>
+            <h2 class="section-title">Strong Foundation for Success</h2>
+            <p class="section-description">Following State Board curriculum with structured pathways from K–10</p>
+        </div>
+        
+        <div class="grid-3">
+            <div class="card glass">
+                <div class="card-icon">🌱</div>
+                <h3 class="card-title">Primary (K–5)</h3>
+                <p class="card-description">Building strong fundamentals with interactive learning, creative exploration, and skill development in a nurturing environment.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">📚</div>
+                <h3 class="card-title">Upper Primary (6–8)</h3>
+                <p class="card-description">Developing critical thinking, subject mastery, and independent learning skills with comprehensive curriculum coverage.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">🎯</div>
+                <h3 class="card-title">High School (9–10)</h3>
+                <p class="card-description">Focused preparation for board exams with conceptual clarity, regular assessments, and personalized support.</p>
+            </div>
+        </div>
+        
+        <div class="mt-2">
+            <div class="glass" style="padding: 2.5rem;">
+                <h3 class="mb-2">Our Academic Approach</h3>
+                <div class="grid-2">
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Strong Fundamentals
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Regular Assessments
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Conceptual Learning
+                        </li>
+                    </ul>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Disciplined Environment
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Personalized Support
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-primary);">✓</span>
+                            Holistic Development
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FUTURE-READY PROGRAMS ==================== -->
+    <section class="section" id="programs" style="background: var(--bg-secondary); margin: 0; padding: var(--spacing-xl) 2rem;">
+        <div class="section-header">
+            <p class="section-subtitle">Future-Ready Programs</p>
+            <h2 class="section-title">9 Unique Programs for Tomorrow's Leaders</h2>
+            <p class="section-description">St. Mary's prepares students not just for exams—but for life</p>
+        </div>
+        
+        <div class="grid-2">
+            <div class="program-card glass">
+                <div class="program-number">01</div>
+                <h4 class="program-title">The Pathfinder Program</h4>
+                <p class="program-subtitle">Career & Future-Self Guidance</p>
+                <p class="card-description">Personalized career counseling and future planning to help students discover their passion and chart their path forward.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">02</div>
+                <h4 class="program-title">The LaunchPad</h4>
+                <p class="program-subtitle">Real-World Internships</p>
+                <p class="card-description">Hands-on experience through internship opportunities that bridge classroom learning with professional environments.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">03</div>
+                <h4 class="program-title">Industry Insights</h4>
+                <p class="program-subtitle">Behind-the-Scenes Tours</p>
+                <p class="card-description">Exclusive visits to companies and organizations to understand real-world applications of academic knowledge.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">04</div>
+                <h4 class="program-title">The Skills Academy</h4>
+                <p class="program-subtitle">Tech, Trade & Life Workshops</p>
+                <ul class="program-features">
+                    <li>Tech & Trade basics</li>
+                    <li>Leadership & communication lab</li>
+                    <li>MyFirstRupee financial literacy</li>
+                    <li>Digital Citizen program</li>
+                    <li>Community Champions project</li>
+                </ul>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">05</div>
+                <h4 class="program-title">Student Connect</h4>
+                <p class="program-subtitle">Inter-School Collaboration</p>
+                <p class="card-description">Building networks and collaborative skills through partnerships with other schools and student communities.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">06</div>
+                <h4 class="program-title">Innovation Hubs</h4>
+                <p class="program-subtitle">STEAM, Coding & Robotics Clubs</p>
+                <p class="card-description">Hands-on learning in science, technology, engineering, arts, and mathematics through engaging club activities.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">07</div>
+                <h4 class="program-title">MentorMatch</h4>
+                <p class="program-subtitle">Professional Mentorship Program</p>
+                <p class="card-description">Connecting students with industry professionals for guidance, inspiration, and real-world insights.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">08</div>
+                <h4 class="program-title">Future-Ready Certifications</h4>
+                <p class="program-subtitle">Skill Development Programs</p>
+                <p class="card-description">Industry-recognized certifications in emerging technologies and essential life skills.</p>
+            </div>
+            
+            <div class="program-card glass">
+                <div class="program-number">09</div>
+                <h4 class="program-title">Opportunity Gateway</h4>
+                <p class="program-subtitle">Scholarship & Higher-Ed Support</p>
+                <p class="card-description">Comprehensive support for scholarships, college applications, and higher education pathways.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CAMPUS & FACILITIES ==================== -->
+    <section class="section" id="campus">
+        <div class="section-header">
+            <p class="section-subtitle">Campus</p>
+            <h2 class="section-title">World-Class Facilities</h2>
+            <p class="section-description">A safe, supportive, and well-structured learning environment</p>
+        </div>
+        
+        <div class="grid-3">
+            <div class="card glass">
+                <div class="card-icon">🏫</div>
+                <h3 class="card-title">Spacious Classrooms</h3>
+                <p class="card-description">Well-ventilated, bright classrooms designed for interactive learning and student engagement.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">🔬</div>
+                <h3 class="card-title">Science Labs</h3>
+                <p class="card-description">Fully equipped laboratories for hands-on experiments and scientific exploration.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">💻</div>
+                <h3 class="card-title">Computer Labs</h3>
+                <p class="card-description">Modern computer facilities with latest software for digital literacy and coding.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">⚽</div>
+                <h3 class="card-title">Sports Ground</h3>
+                <p class="card-description">Dedicated sports area for athletics, games, and physical education activities.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">🎨</div>
+                <h3 class="card-title">Activity Spaces</h3>
+                <p class="card-description">Versatile areas for cultural events, performances, and creative activities.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">🎪</div>
+                <h3 class="card-title">Play Areas</h3>
+                <p class="card-description">Safe and engaging play zones designed specifically for primary students.</p>
+            </div>
+            
+            <div class="card glass">
+                <div class="card-icon">🔒</div>
+                <h3 class="card-title">CCTV Security</h3>
+                <p class="card-description">24/7 surveillance ensuring complete safety and security of all students.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STUDENT LIFE ==================== -->
+    <section class="section" style="background: var(--bg-secondary); margin: 0; padding: var(--spacing-xl) 2rem;">
+        <div class="section-header">
+            <p class="section-subtitle">Student Life</p>
+            <h2 class="section-title">Beyond Academics</h2>
+            <p class="section-description">A vibrant environment that encourages exploration and growth</p>
+        </div>
+        
+        <div class="grid-3">
+            <div class="glass" style="padding: 2rem;">
+                <h3 style="margin-bottom: 1rem;">🏆 Athletics & Sports</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0;">Multiple sports activities</li>
+                    <li style="padding: 0.5rem 0;">Annual competitions</li>
+                    <li style="padding: 0.5rem 0;">Physical fitness programs</li>
+                    <li style="padding: 0.5rem 0;">Team building exercises</li>
+                </ul>
+            </div>
+            
+            <div class="glass" style="padding: 2rem;">
+                <h3 style="margin-bottom: 1rem;">🎭 Arts & Culture</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0;">Cultural programs</li>
+                    <li style="padding: 0.5rem 0;">Music, drama, dance</li>
+                    <li style="padding: 0.5rem 0;">Festival celebrations</li>
+                    <li style="padding: 0.5rem 0;">Annual Day events</li>
+                </ul>
+            </div>
+            
+            <div class="glass" style="padding: 2rem;">
+                <h3 style="margin-bottom: 1rem;">🚀 Clubs & Activities</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0;">Innovation Hubs (STEAM)</li>
+                    <li style="padding: 0.5rem 0;">Coding & Robotics</li>
+                    <li style="padding: 0.5rem 0;">Debate & communication</li>
+                    <li style="padding: 0.5rem 0;">Leadership programs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section">
+        <div class="section-header">
+            <p class="section-subtitle">Gallery</p>
+            <h2 class="section-title">Campus Life in Pictures</h2>
+        </div>
+        
+        <div class="gallery-grid">
+            <!-- Classroom Activities -->
+            <div class="gallery-item glass" data-category="classroom" onclick="openGallery('classroom', 0)">
+                <img src="gallery/classroom/classroom-1.jpg" alt="Classroom Activities" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="classroom-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Interactive Learning</h4>
+                    <p>Engaging classroom sessions</p>
+                </div>
+            </div>
+            
+            <!-- Morning Assembly -->
+            <div class="gallery-item glass" data-category="assembly" onclick="openGallery('assembly', 0)">
+                <img src="gallery/assembly/assembly-1.jpg" alt="Morning Assembly" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="assembly-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Daily Gatherings</h4>
+                    <p>Morning assembly & prayers</p>
+                </div>
+            </div>
+            
+            <!-- Sports Events -->
+            <div class="gallery-item glass" data-category="sports" onclick="openGallery('sports', 0)">
+                <img src="gallery/sports/sports-1.jpg" alt="Sports Events" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="sports-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Athletic Excellence</h4>
+                    <p>Sports & physical education</p>
+                </div>
+            </div>
+            
+            <!-- Cultural Programs -->
+            <div class="gallery-item glass" data-category="cultural" onclick="openGallery('cultural', 0)">
+                <img src="gallery/cultural/cultural-1.jpg" alt="Cultural Programs" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="cultural-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Annual Day Celebrations</h4>
+                    <p>Cultural events & performances</p>
+                </div>
+            </div>
+            
+            <!-- Computer Lab -->
+            <div class="gallery-item glass" data-category="lab" onclick="openGallery('lab', 0)">
+                <img src="gallery/lab/lab-1.jpg" alt="Computer Lab" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="lab-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Digital Learning</h4>
+                    <p>Modern computer facilities</p>
+                </div>
+            </div>
+            
+            <!-- School Campus -->
+            <div class="gallery-item glass" data-category="campus" onclick="openGallery('campus', 0)">
+                <img src="gallery/campus/campus-1.jpg" alt="School Campus" loading="lazy">
+                <div class="gallery-photo-count">📸 <span id="campus-count">0</span> Photos</div>
+                <div class="gallery-overlay">
+                    <h4>Our Beautiful Campus</h4>
+                    <p>Safe & modern infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <button class="lightbox-close" onclick="closeLightbox()">×</button>
+        <button class="lightbox-nav prev" onclick="navigateLightbox(-1)">‹</button>
+        <button class="lightbox-nav next" onclick="navigateLightbox(1)">›</button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-image" id="lightboxImage">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+            <div class="lightbox-counter" id="lightboxCounter"></div>
+            <div class="lightbox-thumbnails" id="lightboxThumbnails"></div>
+        </div>
+    </div>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section" style="background: var(--bg-secondary); margin: 0; padding: var(--spacing-xl) 2rem;">
+        <div class="section-header">
+            <p class="section-subtitle">Testimonials</p>
+            <h2 class="section-title">What Parents Say</h2>
+        </div>
+        
+        <div class="grid-2">
+            <div class="testimonial-card glass">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The holistic approach to education at St. Mary's has truly transformed my child. The focus on both academics and life skills is exceptional.</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">R</div>
+                    <div class="testimonial-info">
+                        <h4>Rajesh Kumar</h4>
+                        <p class="testimonial-role">Parent of Grade 8 Student</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card glass">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The future-ready programs have given my daughter opportunities I never imagined. She's not just learning—she's preparing for real life.</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">P</div>
+                    <div class="testimonial-info">
+                        <h4>Priya Sharma</h4>
+                        <p class="testimonial-role">Parent of Grade 10 Student</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card glass">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">Safe environment, caring teachers, and innovative teaching methods. St. Mary's is where children truly flourish.</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">A</div>
+                    <div class="testimonial-info">
+                        <h4>Anita Reddy</h4>
+                        <p class="testimonial-role">Parent of Grade 5 Student</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card glass">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The personalized attention and mentorship programs have boosted my son's confidence tremendously. Highly recommend!</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">V</div>
+                    <div class="testimonial-info">
+                        <h4>Vikram Patel</h4>
+                        <p class="testimonial-role">Parent of Grade 7 Student</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact" style="background: var(--bg-secondary); margin: 0; padding: var(--spacing-xl) 2rem;">
+        <div class="section-header">
+            <p class="section-subtitle">Contact</p>
+            <h2 class="section-title">Get In Touch</h2>
+        </div>
+        
+        <div class="contact-container">
+            <div>
+                <div class="glass" style="padding: 2.5rem; margin-bottom: 2rem;">
+                    <h3 class="mb-2">Visit Us</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Address</strong><br>
+                            St. Mary's Public School<br>
+                            Sanjeevininagar, Kodigehalli Main Road<br>
+                            Bengaluru, Karnataka – 560097
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone</strong><br>
+                            080-23635080
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            smps.sjn@gmail.com
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!..."
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="glass-strong" style="padding: 2.5rem;">
+                <h3 class="mb-2">Send us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Your Name *</label>
+                        <input type="text" id="contactName" name="contactName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail">Your Email *</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactPhone">Your Phone</label>
+                        <input type="tel" id="contactPhone" name="contactPhone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>St. Mary's Public School</h3>
+                <p>Excellence in Education since 1998</p>
+                <p style="margin-top: 1rem;">
+                    <strong>Phone:</strong> 080-23635080<br>
+                    <strong>Email:</strong> smps.sjn@gmail.com
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📹</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Information</h3>
+                <ul class="footer-links">
+                    <li><a href="#campus">Campus</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>School Info</h3>
+                <ul class="footer-links">
+                    <li>Established: 1998</li>
+                    <li>Board: State Board</li>
+                    <li>Grades: K–10</li>
+                    <li>Location: Bengaluru North</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 St. Mary's Public School, Sanjeevininagar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+        
+        // Check for saved theme preference or default to system preference
+        const savedTheme = localStorage.getItem('theme');
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
+            html.setAttribute('data-theme', 'dark');
+            themeIcon.textContent = '☀️';
+        }
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+        });
+        
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const menuIcon = document.getElementById('menuIcon');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuIcon.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+        
+        // Close mobile menu when clicking a link
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuIcon.textContent = '☰';
+            });
+        });
+        
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        });
+        
+        // Animated Title - Letter by letter fade in
+        const heroTitle = document.getElementById('heroTitle');
+        if (heroTitle) {
+            const text = heroTitle.textContent;
+            heroTitle.textContent = '';
+            
+            text.split('').forEach((char, index) => {
+                const span = document.createElement('span');
+                span.textContent = char;
+                span.style.animationDelay = `${0.5 + index * 0.05}s`;
+                heroTitle.appendChild(span);
+            });
+        }
+        
+        // ==================== GALLERY SYSTEM ====================
+        // Photo collections organized by folder
+        const galleryPhotos = {
+            classroom: [
+                { src: 'gallery/classroom/classroom-1.jpg', caption: 'Interactive Classroom Session' },
+                { src: 'gallery/classroom/classroom-2.jpg', caption: 'Students Learning Together' },
+                { src: 'gallery/classroom/classroom-3.jpg', caption: 'Teacher Engaging Students' },
+                { src: 'gallery/classroom/classroom-4.jpg', caption: 'Group Activity' },
+                { src: 'gallery/classroom/classroom-5.jpg', caption: 'Creative Learning' }
+            ],
+            assembly: [
+                { src: 'gallery/assembly/assembly-1.jpg', caption: 'Morning Assembly' },
+                { src: 'gallery/assembly/assembly-2.jpg', caption: 'Prayer Time' },
+                { src: 'gallery/assembly/assembly-3.jpg', caption: 'National Anthem' },
+                { src: 'gallery/assembly/assembly-4.jpg', caption: 'Student Address' }
+            ],
+            sports: [
+                { src: 'gallery/sports/sports-1.jpg', caption: 'Annual Sports Day' },
+                { src: 'gallery/sports/sports-2.jpg', caption: 'Football Match' },
+                { src: 'gallery/sports/sports-3.jpg', caption: 'Athletic Events' },
+                { src: 'gallery/sports/sports-4.jpg', caption: 'Victory Celebration' },
+                { src: 'gallery/sports/sports-5.jpg', caption: 'Team Spirit' },
+                { src: 'gallery/sports/sports-6.jpg', caption: 'Physical Education' }
+            ],
+            cultural: [
+                { src: 'gallery/cultural/cultural-1.jpg', caption: 'Annual Day Performance' },
+                { src: 'gallery/cultural/cultural-2.jpg', caption: 'Dance Performance' },
+                { src: 'gallery/cultural/cultural-3.jpg', caption: 'Drama Presentation' },
+                { src: 'gallery/cultural/cultural-4.jpg', caption: 'Music Performance' },
+                { src: 'gallery/cultural/cultural-5.jpg', caption: 'Award Ceremony' }
+            ],
+            lab: [
+                { src: 'gallery/lab/lab-1.jpg', caption: 'Computer Lab Session' },
+                { src: 'gallery/lab/lab-2.jpg', caption: 'Coding Practice' },
+                { src: 'gallery/lab/lab-3.jpg', caption: 'Science Experiment' },
+                { src: 'gallery/lab/lab-4.jpg', caption: 'Digital Learning' }
+            ],
+            campus: [
+                { src: 'gallery/campus/campus-1.jpg', caption: 'School Main Entrance' },
+                { src: 'gallery/campus/campus-2.jpg', caption: 'School Building' },
+                { src: 'gallery/campus/campus-3.jpg', caption: 'Playground Area' },
+                { src: 'gallery/campus/campus-4.jpg', caption: 'Garden View' },
+                { src: 'gallery/campus/campus-5.jpg', caption: 'Campus Overview' }
+            ]
+        };
+        
+        // Update photo counts on page load
+        Object.keys(galleryPhotos).forEach(category => {
+            const countElement = document.getElementById(`${category}-count`);
+            if (countElement) {
+                countElement.textContent = galleryPhotos[category].length;
+            }
+        });
+        
+        // Lightbox variables
+        let currentCategory = '';
+        let currentPhotoIndex = 0;
+        
+        // Open gallery lightbox
+        function openGallery(category, index) {
+            currentCategory = category;
+            currentPhotoIndex = index;
+            
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            updateLightbox();
+        }
+        
+        // Close lightbox
+        function closeLightbox() {
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Navigate through photos
+        function navigateLightbox(direction) {
+            const photos = galleryPhotos[currentCategory];
+            currentPhotoIndex = (currentPhotoIndex + direction + photos.length) % photos.length;
+            updateLightbox();
+        }
+        
+        // Update lightbox content
+        function updateLightbox() {
+            const photos = galleryPhotos[currentCategory];
+            const currentPhoto = photos[currentPhotoIndex];
+            
+            document.getElementById('lightboxImage').src = currentPhoto.src;
+            document.getElementById('lightboxImage').alt = currentPhoto.caption;
+            document.getElementById('lightboxCaption').textContent = currentPhoto.caption;
+            document.getElementById('lightboxCounter').textContent = `${currentPhotoIndex + 1} / ${photos.length}`;
+            
+            // Update thumbnails
+            const thumbnailsContainer = document.getElementById('lightboxThumbnails');
+            thumbnailsContainer.innerHTML = '';
+            
+            photos.forEach((photo, index) => {
+                const thumb = document.createElement('img');
+                thumb.src = photo.src;
+                thumb.alt = photo.caption;
+                thumb.className = 'lightbox-thumbnail';
+                if (index === currentPhotoIndex) {
+                    thumb.classList.add('active');
+                }
+                thumb.onclick = () => {
+                    currentPhotoIndex = index;
+                    updateLightbox();
+                };
+                thumbnailsContainer.appendChild(thumb);
+            });
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightboxModal');
+            if (modal.classList.contains('active')) {
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') navigateLightbox(-1);
+                if (e.key === 'ArrowRight') navigateLightbox(1);
+            }
+        });
+        
+        // Close on background click
+        document.getElementById('lightboxModal').addEventListener('click', (e) => {
+            if (e.target.id === 'lightboxModal') {
+                closeLightbox();
+            }
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.offsetTop - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all cards and sections
+        document.querySelectorAll('.card, .trust-card, .program-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+        
+        // Form handling
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you shortly.');
+            e.target.reset();
+        });
+        
+        // Counter animation for stats
+        function animateCounter(element, target, duration) {
+            let current = 0;
+            const increment = target / (duration / 16);
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + (element.dataset.suffix || '');
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + (element.dataset.suffix || '');
+                }
+            }, 16);
+        }
+        
+        // Trigger counter animation when stats section is visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    document.querySelectorAll('.stat-number').forEach(stat => {
+                        const target = parseInt(stat.textContent);
+                        if (!isNaN(target)) {
+                            animateCounter(stat, target, 2000);
+                        }
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+    </script>
+</body>
+</html>
